@@ -5,6 +5,8 @@ LiveVI is an experimental, Windows-only Xbox Series compatibility layer for runn
 > **You must provide your own legally obtained game files.** This repository contains no game files, keys, saves, screenshots, or proprietary assets. Keep your files outside this repository.
 >
 > **Unofficial project.** LiveVI is not affiliated with, endorsed by, or sponsored by Rockstar Games or Take-Two Interactive.
+> Please help out this project by creating pull requests.
+> This project is mainly for AMD cards, NVIDIA support is not planned yet.
 
 ## Status
 
